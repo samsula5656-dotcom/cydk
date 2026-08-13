@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dashboard Leaderboard - CV. DAYA KARSA</title>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; }
+    body {
+      font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+      margin: 0; padding: 0;
+      background-color: #f8fafc;
+      color: #334155;
+    }
+    .main-content { padding: 24px; }
+    
+    /* CARD PODIUM TOP 3 */
+    .top-three-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 16px;
+      margin-bottom: 24px;
+      align-items: end;
+    }
+    .card-podium {
+      background: white;
+      border-radius: 12px;
+      border: 1px solid #e2e8f0;
+      padding: 20px;
+      text-align: center;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+      position: relative;
+    }
+    .card-podium.rank-1 {
+      border: 2px solid #eab308;
+      background: linear-gradient(180deg, #fefce8 0%, #ffffff 100%);
+      transform: translateY(-10px);
+    }
+    .card-podium.rank-2 { border-top: 4px solid #94a3b8; }
+    .card-podium.rank-3 { border-top: 4px solid #b45309; }
+
+    .badge-rank {
+      position: absolute;
+      top: -12px;
+      left: 50%;
+      transform: translateX(-50%);
+      padding: 4px 12px;
+      border-radius: 20px;
+      font-size: 12px;
+      font-weight: bold;
+      color: white;
+    }
+    .rank-1 .badge-rank { background: #eab308; }
+    .rank-2 .badge-rank { background: #94a3b8; }
+    .rank-3 .badge-rank { background: #b45309; }
+
+    .user-avatar {
+      width: 50px;
+      height: 50px;
+      border-radius: 50%;
+      background: #eff6ff;
+      color: #1b365d;
+      font-weight: bold;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin: 10px auto;
+      font-size: 18px;
+    }
+    .user-name { font-weight: 700; color: #1e293b; font-size: 15px; }
+    .total-input { font-size: 22px; font-weight: 800; color: #2b548a; margin-top: 6px; }
+    .total-input span { font-size: 12px; color: #64748b; font-weight: normal; }
+
+    /* TABEL RANKING LENGKAP */
+    .card-table {
+      background: white;
+      border-radius: 10px;
+      border: 1px solid #e2e8f0;
+      padding: 20px;
+    }
+    .table-title {
+      font-size: 16px;
+      font-weight: 700;
+      color: #1b365d;
+      margin-bottom: 16px;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 13px;
+    }
+    th {
+      background-color: #f1f5f9;
+      color: #475569;
+      text-align: left;
+      padding: 10px;
+    }
+    td { padding: 10px; border-bottom: 1px solid #e2e8f0; }
+    .text-center { text-align: center; }
+    .bold { font-weight: bold; }
+  </style>
+</head>
+<body>
+
+  <div class="main-content">
+    
+    <!-- PODIUM 3 BESAR -->
+    <div class="top-three-grid">
+      <!-- Juara 2 -->
+      <div class="card-podium rank-2">
+        <div class="badge-rank">RANK 2</div>
+        <div class="user-avatar">AH</div>
+        <div class="user-name">Ahmad Hidayat</div>
+        <div class="total-input">84 <span>Input</span></div>
+      </div>
+
+      <!-- Juara 1 -->
+      <div class="card-podium rank-1">
+        <div class="badge-rank">👑 RANK 1</div>
+        <div class="user-avatar" style="background: #fef08a;">YS</div>
+        <div class="user-name">YUDDAN SHIDDIQ</div>
+        <div class="total-input" style="color: #ca8a04;">120 <span>Input</span></div>
+      </div>
+
+      <!-- Juara 3 -->
+      <div class="card-podium rank-3">
+        <div class="badge-rank">RANK 3</div>
+        <div class="user-avatar">SR</div>
+        <div class="user-name">Siti Rahma</div>
+        <div class="total-input">65 <span>Input</span></div>
+      </div>
+    </div>
+
+    <!-- TABEL SELURUH RANKING -->
+    <div class="card-table">
+      <div class="table-title">🏆 Perolehan Inputan Terbanyak Member</div>
+      <table>
+        <thead>
+          <tr>
+            <th class="text-center" style="width: 60px;">Peringkat</th>
+            <th>Nama Petugas / Member</th>
+            <th class="text-center">Jumlah Transaksi Di-input</th>
+            <th class="text-center">Persentase Kontribusi</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td class="text-center bold" style="color: #eab308;">#1</td>
+            <td class="bold">YUDDAN SHIDDIQ</td>
+            <td class="text-center bold">120 Transaksi</td>
+            <td class="text-center">38.8%</td>
+          </tr>
+          <tr>
+            <td class="text-center bold" style="color: #94a3b8;">#2</td>
+            <td>Ahmad Hidayat</td>
+            <td class="text-center bold">84 Transaksi</td>
+            <td class="text-center">27.1%</td>
+          </tr>
+          <tr>
+            <td class="text-center bold" style="color: #b45309;">#3</td>
+            <td>Siti Rahma</td>
+            <td class="text-center bold">65 Transaksi</td>
+            <td class="text-center">21.0%</td>
+          </tr>
+          <tr>
+            <td class="text-center">#4</td>
+            <td>Budi Santoso</td>
+            <td class="text-center bold">40 Transaksi</td>
+            <td class="text-center">12.9%</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+  </div>
+
+</body>
+</html>

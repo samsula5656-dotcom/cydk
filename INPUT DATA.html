@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Input Data Transaksi - CV. DAYA KARSA</title>
+  <style>
+    *, *::before, *::after {
+      box-sizing: border-box;
+    }
+    body {
+      font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background-color: #f8fafc;
+      color: #334155;
+    }
+
+    /* TOPBAR HEADER */
+    .topbar {
+      background-color: #ffffff;
+      border-bottom: 1px solid #e2e8f0;
+      padding: 12px 20px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      position: sticky;
+      top: 0;
+      z-index: 100;
+    }
+    .topbar-brand {
+      font-size: 18px;
+      font-weight: 700;
+      color: #1b365d;
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+    .user-profile {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-size: 14px;
+      font-weight: 600;
+    }
+
+    /* LAYOUT UTAMA */
+    .app-container {
+      display: flex;
+      min-height: calc(100vh - 60px);
+    }
+
+    /* SIDEBAR NAVIGASI */
+    .sidebar {
+      width: 250px;
+      background-color: #ffffff;
+      border-right: 1px solid #e2e8f0;
+      padding: 20px 12px;
+      flex-shrink: 0;
+    }
+    .nav-section {
+      font-size: 11px;
+      font-weight: 700;
+      color: #94a3b8;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+      margin: 18px 0 8px 12px;
+    }
+    .nav-item {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      padding: 10px 14px;
+      margin-bottom: 4px;
+      border-radius: 8px;
+      font-size: 14px;
+      font-weight: 600;
+      color: #475569;
+      text-decoration: none;
+      transition: all 0.2s;
+    }
+    .nav-item:hover, .nav-item.active {
+      background-color: #eff6ff;
+      color: #2b548a;
+    }
+
+    /* AREA KANAN FORM */
+    .main-content {
+      flex-grow: 1;
+      padding: 24px;
+    }
+    .card-form {
+      background: white;
+      border-radius: 10px;
+      border: 1px solid #e2e8f0;
+      padding: 24px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.04);
+    }
+    .form-header {
+      font-size: 18px;
+      font-weight: 700;
+      color: #1b365d;
+      margin-bottom: 20px;
+      padding-bottom: 10px;
+      border-bottom: 2px solid #eff6ff;
+    }
+    .form-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 16px;
+    }
+    .form-group {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+    .form-group.full-width {
+      grid-column: span 2;
+    }
+    label {
+      font-size: 13px;
+      font-weight: 600;
+      color: #475569;
+    }
+    input, select, textarea {
+      padding: 10px 12px;
+      border-radius: 6px;
+      border: 1px solid #cbd5e1;
+      background-color: #f8fafc;
+      font-size: 14px;
+      color: #334155;
+      outline: none;
+      transition: border-color 0.2s;
+    }
+    input:focus, select:focus, textarea:focus {
+      border-color: #2b548a;
+      background-color: #ffffff;
+    }
+    .btn-submit {
+      background-color: #2b548a;
+      color: white;
+      padding: 12px 24px;
+      border-radius: 6px;
+      font-size: 14px;
+      font-weight: bold;
+      border: none;
+      cursor: pointer;
+      margin-top: 10px;
+    }
+    .btn-submit:hover {
+      background-color: #1b365d;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- TOPBAR HEADER -->
+  <div class="topbar">
+    <div class="topbar-brand">
+      ☰ CV. DAYA KARSA
+    </div>
+    <div class="user-profile">
+      <span>Halo Member : <strong>YUDDAN SHIDDIQ</strong></span>
+    </div>
+  </div>
+
+  <div class="app-container">
+    <!-- SIDEBAR NAVIGASI -->
+    <div class="sidebar">
+      <a href="#" class="nav-item">
+        <span>📊</span> Dashboard
+      </a>
+
+      <div class="nav-section">FITUR UTAMA</div>
+      <a href="#" class="nav-item active">
+        <span>📝</span> Input Data
+      </a>
+      <a href="#" class="nav-item">
+        <span>📋</span> Riwayat Data
+      </a>
+      <a href="#" class="nav-item">
+        <span>💰</span> Jumlah Fee
+      </a>
+
+      <div class="nav-section">AKUN</div>
+      <a href="#" class="nav-item" style="color: #ef4444;">
+        <span>🚪</span> Logout
+      </a>
+    </div>
+
+    <!-- MAIN CONTENT (FORM INPUT) -->
+    <div class="main-content">
+      <div class="card-form">
+        <div class="form-header">📝 Form Input Data Transaksi</div>
+
+        <form>
+          <div class="form-grid">
+            <!-- 1. Nama Lengkap -->
+            <div class="form-group">
+              <label>Nama Lengkap (Petugas/Penginput)</label>
+              <input type="text" value="YUDDAN SHIDDIQ" required>
+            </div>
+
+            <!-- 2. Nama Pemesan -->
+            <div class="form-group">
+              <label>Nama Pemesan</label>
+              <input type="text" placeholder="Masukkan nama pemesan" required>
+            </div>
+
+            <!-- 3. Nama Barang -->
+            <div class="form-group">
+  <label for="nama_barang">NAMA BARANG *</label>
+  <select name="nama_barang" id="nama_barang" required>
+    <option value="">-- Pilih Barang --</option>
+    
+    <!-- POCO -->
+    <option value="POCO C71 4/128">POCO C71 4/128</option>
+    <option value="POCO C81 Pro 4GB/128G">POCO C81 Pro 4GB/128G</option>
+    <option value="POCO C85 8/256">POCO C85 8/256</option>
+    <option value="POCO M7 8/256">POCO M7 8/256</option>
+    <option value="POCO X7 PRO 5G 12/512">POCO X7 PRO 5G 12/512</option>
+    <option value="POCO X8 PRO MAX 8/256">POCO X8 PRO MAX 8/256</option>
+    
+    <!-- REDMI -->
+    <option value="REDMI A5 4/128">REDMI A5 4/128</option>
+    
+    <!-- INFINIX -->
+    <option value="INFINIX SMART 10 3/64">INFINIX SMART 10 3/64</option>
+    <option value="INFINIX SMART 10 4/64">INFINIX SMART 10 4/64</option>
+    <option value="INFINIX SMART 10 4/128">INFINIX SMART 10 4/128</option>
+    <option value="INFINIX SMART 10 PLUS 8/128">INFINIX SMART 10 PLUS 8/128</option>
+    <option value="INFINIX SMART 20 4/64">INFINIX SMART 20 4/64</option>
+    <option value="INFINIX SMART 20 4/128GB">INFINIX SMART 20 4/128GB</option>
+    <option value="INFINIX HOT 60i 6/128">INFINIX HOT 60i 6/128</option>
+    
+    <!-- ITEL -->
+    <option value="ITEL POWER 70 4/128">ITEL POWER 70 4/128</option>
+    <option value="ITEL A90 4/128">ITEL A90 4/128</option>
+    <option value="ITEL A100 C 4/64">ITEL A100 C 4/64</option>
+    
+    <!-- VIVO -->
+    <option value="VIVO Y28 6/128">VIVO Y28 6/128</option>
+    <option value="VIVO Y19S 4/64">VIVO Y19S 4/64</option>
+    <option value="VIVO Y19S 4/128">VIVO Y19S 4/128</option>
+    <option value="VIVO Y28 8/128">VIVO Y28 8/128</option>
+    <option value="VIVO Y03T 4/64">VIVO Y03T 4/64</option>
+    <option value="VIVO Y03T 4/128">VIVO Y03T 4/128</option>
+    <option value="VIVO Y04S 4/64">VIVO Y04S 4/64</option>
+    <option value="VIVO Y19sGT 5G 6/128">VIVO Y19sGT 5G 6/128</option>
+    <option value="VIVO Y21D 4/128">VIVO Y21D 4/128</option>
+    
+    <!-- OPPO -->
+    <option value="OPPO A6x 4/64">OPPO A6x 4/64</option>
+    
+    <!-- TECHNO -->
+    <option value="TECHNO CAMON 40 PRO 8/256">TECHNO CAMON 40 PRO 8/256</option>
+    <option value="TECHNO SPARK GO 3 4/64">TECHNO SPARK GO 3 4/64</option>
+    <option value="TECHNO SPARK GO 3 4/128">TECHNO SPARK GO 3 4/128</option>
+    
+    <!-- PHILIPS -->
+    <option value="PHILIPS SETRIKA KERING CLASSIC HD1172/99">PHILIPS SETRIKA KERING CLASSIC HD1172/99</option>
+    
+    <!-- REALME -->
+    <option value="REALME C71 4GB+8GB/128GB">REALME C71 4GB+8GB/128GB</option>
+    
+    <!-- SAMSUNG -->
+    <option value="SAMSUNG GALAXY A07 LTE 4/64GB">SAMSUNG GALAXY A07 LTE 4/64GB</option>
+  </select>
+            <!-- 4. Jumlah Barang -->
+            <div class="form-group">
+              <label>Jumlah Barang</label>
+              <input type="number" value="1" min="1" required>
+            </div>
+
+            <!-- 5. Nomor Pesanan -->
+            <div class="form-group">
+              <label>Nomor Pesanan</label>
+              <input type="text" placeholder="Contoh: ORD-10023" required>
+            </div>
+
+            <!-- 6. Nomor Resi -->
+            <div class="form-group">
+              <label>No Resi</label>
+              <input type="text" placeholder="Contoh: JNT-8823901" required>
+            </div>
+
+            <!-- 7. Harga pada Pembelian -->
+            <div class="form-group">
+              <label>Harga pada Pembelian (Rp)</label>
+              <input type="number" placeholder="Rp 0" required>
+            </div>
+
+            <!-- 8. Harga Maxx -->
+            <div class="form-group">
+              <label>Harga Maxx (Rp)</label>
+              <input type="number" placeholder="Rp 0" required>
+            </div>
+
+            <!-- 9. Tanggal Pemesanan -->
+            <div class="form-group">
+              <label>Tanggal Pemesanan</label>
+              <input type="date" required>
+            </div>
+
+            <!-- 10. Status Paket -->
+            <div class="form-group">
+              <label>Status Paket</label>
+              <select required>
+                <option value="Diproses">Diproses</option>
+                <option value="Dikirim">Dikirim</option>
+                <option value="Selesai">Selesai</option>
+                <option value="Dibatalkan">Dibatalkan</option>
+              </select>
+            </div>
+
+            <!-- Dropdown Alamat -->
+<div class="form-group">
+  <label for="alamat">ALAMAT *</label>
+  <select name="alamat" id="alamat" required>
+    <option value="">-- Pilih Alamat --</option>
+    <option value="BM REALOD">BM REALOD</option>
+    <option value="BABAKAN">BABAKAN</option>
+    <option value="BABAKAN DAUD">BABAKAN DAUD</option>
+    <option value="HM PEDURUNGAN">HM PEDURUNGAN</option>
+    <option value="IDR SUKOREJO">IDR SUKOREJO</option>
+    <option value="LS JOGJA BANTUL">LS JOGJA BANTUL</option>
+    <option value="PANDUGO BARU">PANDUGO BARU</option>
+  </select>
+</div>
+          <button type="submit" class="btn-submit">💾 Simpan Data Transaksi</button>
+        </form>
+      </div>
+    </div>
+  </div>
+
+</body>
+</html>

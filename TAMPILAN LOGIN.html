@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <base target="_top">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portal Resmi YUDDAN SHIDDIQ - CV. DAYA KARSA</title>
+  <style>
+    *, *::before, *::after {
+      box-sizing: border-box;
+    }
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background-color: #f4f6f9;
+      margin: 0;
+      padding: 20px 10px;
+    }
+    .card {
+      max-width: 420px;
+      margin: 30px auto;
+      background: white;
+      border-radius: 12px;
+      box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+      overflow: hidden;
+      border: 1px solid #e1e4e8;
+    }
+
+    /* HEADER UTAMA: PROFIL A.N YUDDAN SHIDDIQ & CV. DAYA KARSA */
+    .header-banner {
+      background: linear-gradient(135deg, #1b365d 0%, #2b548a 100%);
+      color: white;
+      padding: 25px 20px;
+      text-align: center;
+      border-bottom: 4px solid #d97706;
+    }
+    .owner-badge {
+      display: inline-block;
+      background-color: #d97706;
+      color: white;
+      font-size: 11px;
+      font-weight: bold;
+      padding: 3px 12px;
+      border-radius: 20px;
+      margin-bottom: 8px;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+    }
+    .header-banner h1 {
+      margin: 0;
+      font-size: 22px;
+      font-weight: 700;
+      letter-spacing: 0.5px;
+    }
+    .header-banner .tagline {
+      font-size: 12px;
+      color: #cbd5e1;
+      margin-top: 5px;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+    }
+
+    /* FORM ISIAN LOGIN */
+    .form-body {
+      padding: 25px 20px;
+    }
+    .form-group {
+      margin-bottom: 16px;
+    }
+    label {
+      display: block;
+      font-weight: 600;
+      font-size: 13px;
+      color: #475569;
+      margin-bottom: 6px;
+    }
+    input {
+      width: 100%;
+      padding: 11px 14px;
+      border: 1px solid #cbd5e1;
+      border-radius: 6px;
+      font-size: 14px;
+      outline: none;
+      transition: all 0.2s;
+    }
+    input:focus {
+      border-color: #2b548a;
+      box-shadow: 0 0 0 3px rgba(43, 84, 138, 0.15);
+    }
+    
+    .action-links {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 20px;
+      font-size: 12px;
+    }
+    .action-links a {
+      color: #2b548a;
+      text-decoration: none;
+      font-weight: 600;
+    }
+    .action-links a:hover {
+      text-decoration: underline;
+    }
+
+    button {
+      width: 100%;
+      background-color: #1b365d;
+      color: white;
+      padding: 12px;
+      border: none;
+      border-radius: 6px;
+      font-size: 15px;
+      font-weight: bold;
+      cursor: pointer;
+      transition: background-color 0.2s;
+    }
+    button:hover {
+      background-color: #2b548a;
+    }
+
+    /* FOOTER & CUSTOMER SERVICE */
+    .cs-box {
+      margin-top: 25px;
+      padding-top: 15px;
+      border-top: 1px solid #e2e8f0;
+      text-align: center;
+      font-size: 13px;
+      color: #64748b;
+    }
+    .cs-box a {
+      color: #16a34a;
+      font-weight: bold;
+      text-decoration: none;
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      margin-top: 5px;
+    }
+    .cs-box a:hover {
+      text-decoration: underline;
+    }
+    .copyright {
+      text-align: center;
+      font-size: 11px;
+      color: #94a3b8;
+      margin-top: 15px;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="card">
+    <!-- HEADER RESMI WEB A.N. YUDDAN SHIDDIQ -->
+    <div class="header-banner">
+      <div class="owner-badge">SYSTEM OWNER: YUDDAN SHIDDIQ</div>
+      <h1>CV. DAYA KARSA</h1>
+      <div class="tagline">Portal Akses Masuk Real-Time</div>
+    </div>
+
+    <!-- FORM LOGIN -->
+    <div class="form-body">
+      <form id="loginForm" onsubmit="handleLogin(event)">
+        <div class="form-group">
+          <label>Username / Email</label>
+          <input type="text" id="username" placeholder="Masukkan username Anda" required>
+        </div>
+
+        <div class="form-group">
+          <label>Password</label>
+          <input type="password" id="password" placeholder="Masukkan password" required>
+        </div>
+
+        <div class="action-links">
+          <a href="#" onclick="alert('Silakan hubungi Yuddan Shiddiq untuk pendaftaran akun baru.')">Daftar Akun Baru</a>
+          <a href="#" onclick="alert('Silakan hubungi Admin Yuddan Shiddiq via WhatsApp untuk reset password.')">Lupa Kata Sandi?</a>
+        </div>
+
+        <button type="submit">Masuk ke Sistem</button>
+      </form>
+
+      <!-- CUSTOMER SERVICE LINK -->
+      <div class="cs-box">
+        Official Web & Services by <strong>YUDDAN SHIDDIQ</strong><br>
+        <a href="https://wa.me/6287762790480?text=Halo%20Mas%20Yuddan,%20saya%20butuh%20bantuan%20login%20sistem" target="_blank">
+          💬 Customer Service (WhatsApp: 087762790480)
+        </a>
+      </div>
+
+      <div class="copyright">
+        &copy; CV. Daya Karsa &bull; Managed by Yuddan Shiddiq
+      </div>
+    </div>
+  </div>
+
+  <script>
+    function handleLogin(e) {
+      e.preventDefault();
+      var user = document.getElementById('username').value;
+      alert('Memproses verifikasi akun: ' + user);
+    }
+  </script>
+
+</body>
+</html>

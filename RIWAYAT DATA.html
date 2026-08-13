@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Riwayat Data Transaksi - CV. DAYA KARSA</title>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; }
+    body {
+      font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+      margin: 0; padding: 0;
+      background-color: #f8fafc;
+      color: #334155;
+    }
+    .main-content { padding: 24px; }
+    .card-table {
+      background: white;
+      border-radius: 10px;
+      border: 1px solid #e2e8f0;
+      padding: 24px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.04);
+    }
+    .table-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 20px;
+      padding-bottom: 10px;
+      border-bottom: 2px solid #eff6ff;
+    }
+    .table-title {
+      font-size: 18px;
+      font-weight: 700;
+      color: #1b365d;
+    }
+    .table-responsive {
+      overflow-x: auto;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 13px;
+      text-align: left;
+    }
+    th {
+      background-color: #f1f5f9;
+      color: #1e293b;
+      font-weight: 700;
+      padding: 12px 10px;
+      border-bottom: 2px solid #cbd5e1;
+      white-space: nowrap;
+    }
+    td {
+      padding: 10px;
+      border-bottom: 1px solid #e2e8f0;
+      white-space: nowrap;
+    }
+    tr:hover { background-color: #f8fafc; }
+    .badge {
+      padding: 4px 8px;
+      border-radius: 4px;
+      font-size: 11px;
+      font-weight: bold;
+    }
+    .badge-proses { background: #fef3c7; color: #d97706; }
+    .badge-kirim { background: #dbeafe; color: #2563eb; }
+    .badge-selesai { background: #dcfce7; color: #16a34a; }
+  </style>
+</head>
+<body>
+
+  <div class="main-content">
+    <div class="card-table">
+      <div class="table-header">
+        <div class="table-title">📋 Riwayat Data Transaksi</div>
+      </div>
+
+      <div class="table-responsive">
+        <table>
+          <thead>
+            <tr>
+              <th>No</th>
+              <th>Tgl Pesan</th>
+              <th>No Pesanan</th>
+              <th>No Resi</th>
+              <th>Petugas</th>
+              <th>Pemesan</th>
+              <th>Nama Barang</th>
+              <th>E-Commerce</th>
+              <th>Jumlah</th>
+              <th>Harga Beli</th>
+              <th>Harga Maxx</th>
+              <th>Alamat</th>
+              <th>Status</th>
+            </tr>
+          </thead>
+          <tbody>
+            <!-- Contoh Data Row 1 -->
+            <tr>
+              <td>1</td>
+              <td>2026-08-12</td>
+              <td>ORD-10023</td>
+              <td>JNT-8823901</td>
+              <td>YUDDAN SHIDDIQ</td>
+              <td>Budi Santoso</td>
+              <td>POCO X7 PRO 5G 12/512</td>
+              <td>SHOPEE</td>
+              <td>1</td>
+              <td>Rp 4.500.000</td>
+              <td>Rp 5.000.000</td>
+              <td>BM REALOD</td>
+              <td><span class="badge badge-proses">Diproses</span></td>
+            </tr>
+            <!-- Contoh Data Row 2 -->
+            <tr>
+              <td>2</td>
+              <td>2026-08-11</td>
+              <td>ORD-10024</td>
+              <td>TKP-9912043</td>
+              <td>YUDDAN SHIDDIQ</td>
+              <td>Siti Rahma</td>
+              <td>VIVO Y28 6/128</td>
+              <td>TOKPED</td>
+              <td>2</td>
+              <td>Rp 2.100.000</td>
+              <td>Rp 2.400.000</td>
+              <td>BABAKAN</td>
+              <td><span class="badge badge-selesai">Selesai</span></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+
+</body>
+</html>
